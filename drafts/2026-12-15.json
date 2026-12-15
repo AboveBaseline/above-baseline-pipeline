@@ -1,0 +1,36 @@
+{
+  "date": "December 15, 2026",
+  "generated_at": "2026-12-15T06:14:28.927559",
+  "stories": [
+    {
+      "title": "Oruka's Psoriasis Drug Shows Promise for Once-Yearly Dosing",
+      "category": "PK/PD",
+      "excerpt": "Oruka's psoriasis drug demonstrates potential for annual dosing, a significant advancement in patient compliance. This could reshape treatment paradigms in chronic dermatological conditions.",
+      "content": "Oruka has announced promising long-term results for its psoriasis drug, which could potentially be administered just once a year. This development marks a significant advancement in the treatment of chronic dermatological conditions, offering a more convenient dosing schedule compared to existing therapies. The drug's mechanism and efficacy in maintaining symptom control over an extended period are key highlights of the study.\n\nThe potential for once-yearly dosing could revolutionize patient adherence and quality of life, reducing the burden of frequent medication schedules. This is particularly important in chronic conditions like psoriasis, where long-term management is crucial. The findings suggest a shift towards more patient-friendly treatment regimens, which could influence future drug development strategies.\n\nFor CROs and biotech companies, this development underscores the importance of innovative PK/PD modeling approaches to optimize dosing schedules. It highlights the need for robust study designs that can accurately assess long-term efficacy and safety. As the industry moves towards more patient-centric therapies, sponsors should consider the implications of extended dosing intervals in their clinical trial designs and regulatory submissions.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/oruka-psoriasis-drug-long-term-results-everlast-skyrizi/877202/",
+      "read_time": "3 min read",
+      "date": "December 15, 2026"
+    },
+    {
+      "title": "Cabaletta Halts Autoimmune Cell Therapy Trial After Patient Death",
+      "category": "ADA & Immunogenicity",
+      "excerpt": "Cabaletta pauses its autoimmune cell therapy trial following a patient death, raising concerns about CAR-T safety in non-cancer indications. This incident highlights the critical need for robust immunogenicity assessments.",
+      "content": "Cabaletta Bio has suspended its clinical trial of an autoimmune cell therapy after a patient death, casting a shadow over the safety of CAR-T therapies in non-cancer applications. The trial involved rese-cel, a CAR-T therapy designed to treat autoimmune diseases, but the fatality has prompted a reevaluation of the therapy's risk profile.\n\nThis development raises significant concerns about the safety and immunogenicity of CAR-T therapies beyond oncology. The incident underscores the complexities of translating CAR-T technology to autoimmune diseases, where the immune system's role is inherently different. It highlights the urgent need for comprehensive safety assessments and monitoring protocols in these trials.\n\nFor CROs and sponsors, this case emphasizes the importance of designing assays with high sensitivity to detect potential immunogenic responses early. It also points to the necessity of developing robust cut point strategies and distinguishing between neutralizing antibodies (NAb) and general anti-drug antibodies (ADA) in regulatory submissions. As the field expands, ensuring patient safety through meticulous immunogenicity assessments will be paramount.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/cabaletta-patient-death-autoimmune-car-t-rese-cel/877229/",
+      "read_time": "3 min read",
+      "date": "December 15, 2026"
+    },
+    {
+      "title": "Bristol Myers and J&J's Blood Thinner Fails in Stroke Prevention Study",
+      "category": "Small Molecule",
+      "excerpt": "Milvexian, a blood thinner from Bristol Myers and J&J, fails to prevent secondary strokes, challenging assumptions about its efficacy. This setback may impact future anticoagulant development strategies.",
+      "content": "Bristol Myers Squibb and Johnson & Johnson's blood thinner, milvexian, has failed to meet its primary endpoint in a study aimed at preventing secondary strokes. The results were described as 'stunning,' given the high expectations for the drug's performance in this critical area of cardiovascular health.\n\nThis failure challenges existing assumptions about the efficacy of novel anticoagulants in stroke prevention and could have significant implications for the development of similar therapies. It raises questions about the underlying mechanisms and potential formulation strategies that could enhance bioavailability and therapeutic outcomes.\n\nFor CROs and biotech companies, this outcome highlights the importance of comprehensive formulation strategies and solid-state considerations in small molecule development. It underscores the need for a deeper understanding of the drug's pharmacokinetics and the potential impact of BCS class on its clinical performance. As the industry seeks to innovate in anticoagulant therapies, these factors will be critical in guiding future research and development efforts.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/bristol-myers-milvexian-fail-secondary-stroke-prevention-study-results/877191/",
+      "read_time": "3 min read",
+      "date": "December 15, 2026"
+    }
+  ]
+}

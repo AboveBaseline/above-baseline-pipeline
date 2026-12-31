@@ -1,0 +1,36 @@
+{
+  "date": "December 31, 2026",
+  "generated_at": "2026-12-31T17:00:14.504425",
+  "stories": [
+    {
+      "title": "FDA Grants Priority Review to Compass' Psychedelic Depression Therapy",
+      "category": "My Picks",
+      "excerpt": "Compass Pathways' psychedelic treatment for depression receives expedited FDA review, signaling a potential shift in mental health therapies.",
+      "content": "The FDA has accepted Compass Pathways' application for a priority review of its psychedelic therapy aimed at treating depression. This decision highlights the growing interest in alternative mental health treatments and the potential for psychedelics to offer new therapeutic options. For CROs and biotech companies, this development underscores the importance of staying abreast of regulatory trends and exploring novel therapeutic areas that could redefine treatment paradigms.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/compass-fda-psychedelic-depression-review-approval-application-accepted/886725/",
+      "read_time": "3 min read",
+      "date": "December 31, 2026"
+    },
+    {
+      "title": "AstraZeneca Halts Development of Bispecific Cancer Drug",
+      "category": "My Picks",
+      "excerpt": "AstraZeneca discontinues its bispecific cancer drug, reflecting challenges in the bispecific antibody space.",
+      "content": "AstraZeneca has decided to discontinue the development of its bispecific cancer drug, Volrustomig, targeting PD-1 and CTLA-4. This move highlights the difficulties faced in the bispecific antibody field, where balancing efficacy and safety remains a significant challenge. For CROs and biotech firms, this serves as a reminder of the complexities involved in bispecific drug development and the need for robust preclinical and clinical strategies to mitigate risks.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/astrazeneca-discontinue-volrustomig-bispecific-pd1-ctla4/886557/",
+      "read_time": "3 min read",
+      "date": "December 31, 2026"
+    },
+    {
+      "title": "Vertex's Muscular Dystrophy Drug Faces Mixed Market Response",
+      "category": "PK/PD",
+      "excerpt": "Vertex's new data on its muscular dystrophy drug receives a lukewarm reception, raising questions about its market potential.",
+      "content": "Vertex Pharmaceuticals has released new trial data for its muscular dystrophy drug, which has been met with a mixed reception from Wall Street. The data raises questions about the drug's market potential and efficacy in treating myotonic dystrophy. For CROs and sponsors, this highlights the importance of rigorous PK/PD modeling and study design to ensure robust data that can withstand market scrutiny and support regulatory submissions.",
+      "source_name": "BioPharma Dive - Latest News",
+      "source_url": "https://www.biopharmadive.com/news/vertex-dm1-trial-data-entrada-myotonic-dystrophy/886558/",
+      "read_time": "3 min read",
+      "date": "December 31, 2026"
+    }
+  ]
+}
